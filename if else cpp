@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std:
+int main() {
+    int player;
+    string rain;
+    cout<<"enter number of player = "<<endl;
+    cin>>player;
+    cout<<"enter yes/no if it is raining "<<endl;
+    cin>>rain;
+    if (rain == "no")
+    if (player == 11)
+    cout << "match will happan!" <<endl;
+else
+cout<<"match abandoned! not enough players." << endl;
+else
+cout<<"match abandoned due to rain!<<endl;"
+
+return 0;
+
+}

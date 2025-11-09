@@ -1,0 +1,15 @@
+
+#include <iostream>
+using namespace std;
+int main() {
+    int a;
+    double da,hra,gross,net;
+    cout<<"Enter salary";
+    cin>>a;
+    da=a*0.25;
+    hra=a*0.15;
+    gross=(a+da+hra);
+     double pf=gross*0.1;
+    net=gross-pf;
+    cout<<net;
+}
